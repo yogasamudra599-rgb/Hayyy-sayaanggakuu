@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Secret Page 💖</title>
+    <style>
+        body {
+            background-color: #0f172a;
+            color: white;
+            font-family: Arial;
+            text-align: center;
+            margin-top: 100px;
+        }
+         input, button {
+           padding: 10px;
+            margin: 10px;
+            border-radius: 10px;
+            border: none;
+         }
+         button {
+            background-color: pink;
+            cursor: pointer;
+         }
+         #content {
+            display: none;
+            margin-top: 30px;
+         }
+    </style>
+</head>
+<body>
+
+    <h2>🔐 Enter Password First</h2>
+    <input type="password" id="pass" placeholder="hint: something cute 😉">
+    <br>
+    <button onclick="checkPass()"></button>Unclock</button>
+
+    <div id="content">
+        <img src="dinner.jpg" width="200" style="border-radius:20px; margin-bottom:15px;">
+
+        <h2>Hii youu 💖</h2>
+        <p>Aku punya pertanyaan penting...</p>
+        <p>Would you like to have dinner with me tomorrow?🍽️</p>
+        <p>Just you and me, good food & good vibes ✨</p>
+    </div>
+
+    <script>
+        function checkPass() {
+            var password = document.getElementById("pass").value;
+
+            if(password === "061203"){
+                document.getElementById("content").style.display = "block";
+            } else {
+                alert("Wleeeekk salaaaahhh");
+            }
+        }
+    </script>
+</body>
+</html>
